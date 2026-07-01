@@ -1,0 +1,52 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+nav{
+    display: flex;
+
+    justify-content: space-between;
+    
+    padding: 20px;
+    
+    background: black;
+    
+    color: white;
+}
+
+ul{
+    display: flex;
+
+    gap: 20px;
+    
+    list-style: none;
+}
+
+section{
+    padding: 50px;
+
+    text-align: center;
+}
+
+button{
+    padding:15px 25px;
+
+    background: blue;
+    
+    color: white;
+    
+    border: none;
+    
+    border-radius: 5px;
+}
+
+footer{
+    background: black;
+
+    color: white;
+    
+    text-align: center;
+    
+    padding: 20px;
+}
